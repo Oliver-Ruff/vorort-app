@@ -1,0 +1,331 @@
+{
+  "wuensche": [
+    {
+      "kategorie": "Fliesen und Oberflächen",
+      "text": "Alte Fliesen sollen ab",
+      "stufe": 0
+    },
+    {
+      "kategorie": "Fliesen und Oberflächen",
+      "text": "Alte Fliesen sollen dran bleiben",
+      "stufe": 0
+    },
+    {
+      "kategorie": "Fliesen und Oberflächen",
+      "text": "Fliesen im Format 60×60 reichen",
+      "stufe": 0
+    },
+    {
+      "kategorie": "Fliesen und Oberflächen",
+      "text": "Großformat-Fliesen gewünscht",
+      "stufe": 2
+    },
+    {
+      "kategorie": "Fliesen und Oberflächen",
+      "text": "Gehrungsschnitte gewünscht",
+      "stufe": 3
+    },
+    {
+      "kategorie": "Fliesen und Oberflächen",
+      "text": "Fugenlos / Mikrozement gewünscht",
+      "stufe": 3
+    },
+    {
+      "kategorie": "Fliesen und Oberflächen",
+      "text": "Marmor gewünscht",
+      "stufe": 3
+    },
+    {
+      "kategorie": "Fliesen und Oberflächen",
+      "text": "Epoxidharz-Boden gewünscht",
+      "stufe": 3
+    },
+    {
+      "kategorie": "Fliesen und Oberflächen",
+      "text": "Fugenlose Wandpaneele (Alu-Verbundplatten) gewünscht",
+      "stufe": 0
+    },
+    {
+      "kategorie": "Wo gefliest wird",
+      "text": "Boden wird gefliest",
+      "stufe": 0
+    },
+    {
+      "kategorie": "Wo gefliest wird",
+      "text": "Wände werden gefliest",
+      "stufe": 0
+    },
+    {
+      "kategorie": "Wo gefliest wird",
+      "text": "Fliesen halbhoch",
+      "stufe": 0
+    },
+    {
+      "kategorie": "Wo gefliest wird",
+      "text": "Fliesen bis 2 m (Türhöhe)",
+      "stufe": 0
+    },
+    {
+      "kategorie": "Wo gefliest wird",
+      "text": "Fliesen raumhoch",
+      "stufe": 0
+    },
+    {
+      "kategorie": "Wo gefliest wird",
+      "text": "Fliesen nur in Teilbereichen",
+      "stufe": 0
+    },
+    {
+      "kategorie": "Wanne und Dusche",
+      "text": "Badewanne",
+      "stufe": 0
+    },
+    {
+      "kategorie": "Wanne und Dusche",
+      "text": "Freistehende Badewanne gewünscht",
+      "stufe": 2
+    },
+    {
+      "kategorie": "Wanne und Dusche",
+      "text": "Dusche",
+      "stufe": 0
+    },
+    {
+      "kategorie": "Wanne und Dusche",
+      "text": "Badewanne raus, Dusche rein",
+      "stufe": 2
+    },
+    {
+      "kategorie": "Wanne und Dusche",
+      "text": "Flache Duschwanne reicht",
+      "stufe": 0
+    },
+    {
+      "kategorie": "Wanne und Dusche",
+      "text": "Bodengleiche geflieste Dusche",
+      "stufe": 2
+    },
+    {
+      "kategorie": "Wanne und Dusche",
+      "text": "Glasabtrennung für die Dusche gewünscht",
+      "stufe": 0
+    },
+    {
+      "kategorie": "Wanne und Dusche",
+      "text": "Revisionsdusche (aufklappbarer Duschboden) gewünscht",
+      "stufe": 2
+    },
+    {
+      "kategorie": "Wanne und Dusche",
+      "text": "Regendusche gewünscht",
+      "stufe": 0
+    },
+    {
+      "kategorie": "Wanne und Dusche",
+      "text": "Emotionsdusche gewünscht",
+      "stufe": 2
+    },
+    {
+      "kategorie": "WC, Waschtisch, Armaturen",
+      "text": "Dusch-WC gewünscht",
+      "stufe": 2
+    },
+    {
+      "kategorie": "WC, Waschtisch, Armaturen",
+      "text": "Versteckte Klobürste gewünscht",
+      "stufe": 2
+    },
+    {
+      "kategorie": "WC, Waschtisch, Armaturen",
+      "text": "Armaturen",
+      "stufe": 0
+    },
+    {
+      "kategorie": "WC, Waschtisch, Armaturen",
+      "text": "Gehobene Markenarmaturen und Keramik (z. B. Grohe)",
+      "stufe": 2
+    },
+    {
+      "kategorie": "WC, Waschtisch, Armaturen",
+      "text": "Edelstahlarmaturen gewünscht",
+      "stufe": 2
+    },
+    {
+      "kategorie": "WC, Waschtisch, Armaturen",
+      "text": "Hochwertige Serienmöbel, Waschtisch bis 1,20 m",
+      "stufe": 2
+    },
+    {
+      "kategorie": "WC, Waschtisch, Armaturen",
+      "text": "Waschtisch nach Maß",
+      "stufe": 2
+    },
+    {
+      "kategorie": "Möbel, Nischen, Licht",
+      "text": "Einbauschrank / Stauraum",
+      "stufe": 2
+    },
+    {
+      "kategorie": "Möbel, Nischen, Licht",
+      "text": "Einbauschränke in Echtholz (z. B. Volleiche)",
+      "stufe": 3
+    },
+    {
+      "kategorie": "Möbel, Nischen, Licht",
+      "text": "Nischen gewünscht",
+      "stufe": 2
+    },
+    {
+      "kategorie": "Möbel, Nischen, Licht",
+      "text": "Lichtkonzept / indirektes Licht",
+      "stufe": 2
+    },
+    {
+      "kategorie": "Möbel, Nischen, Licht",
+      "text": "Versenkbare Kleiderhaken",
+      "stufe": 3
+    },
+    {
+      "kategorie": "Raum und Technik",
+      "text": "Alles bleibt an seinem Platz",
+      "stufe": 0
+    },
+    {
+      "kategorie": "Raum und Technik",
+      "text": "Einzelnes soll versetzt werden",
+      "stufe": 2
+    },
+    {
+      "kategorie": "Raum und Technik",
+      "text": "Raum soll neu aufgeteilt werden",
+      "stufe": 2
+    },
+    {
+      "kategorie": "Raum und Technik",
+      "text": "Elektroarbeiten nötig",
+      "stufe": 0
+    },
+    {
+      "kategorie": "Raum und Technik",
+      "text": "Sanitärarbeiten nötig",
+      "stufe": 2
+    },
+    {
+      "kategorie": "Raum und Technik",
+      "text": "Barrierefrei / altersgerecht",
+      "stufe": 2
+    },
+    {
+      "kategorie": "Planung",
+      "text": "Beratung und Skizze reichen",
+      "stufe": 0
+    },
+    {
+      "kategorie": "Planung",
+      "text": "Gestaltungsplanung gewünscht",
+      "stufe": 2
+    },
+    {
+      "kategorie": "Planung",
+      "text": "3D-Planung gewünscht",
+      "stufe": 2
+    },
+    {
+      "kategorie": "Planung",
+      "text": "Mitsprache bei Nischen, Möbeln und Licht",
+      "stufe": 2
+    },
+    {
+      "kategorie": "Planung",
+      "text": "Individuelle Licht- und Gestaltungsplanung",
+      "stufe": 3
+    },
+    {
+      "kategorie": "Planung",
+      "text": "Sonderlösungen gewünscht",
+      "stufe": 3
+    },
+    {
+      "kategorie": "Planung",
+      "text": "Kunde weiß noch nicht genau, was er will",
+      "stufe": 0
+    }
+  ],
+  "stufenAnzahl": 3,
+  "felder": [
+    {
+      "name": "Anlass",
+      "art": "auswahl",
+      "optionen": [
+        "eingetragen",
+        "über unser Online-Formular",
+        "über unser Facebook-Formular",
+        "über unsere Website",
+        "auf Empfehlung von [EMPFEHLER]",
+        "telefonisch"
+      ]
+    },
+    {
+      "name": "Empfohlen von",
+      "art": "text",
+      "optionen": []
+    },
+    {
+      "name": "Stockwerk",
+      "art": "kurz",
+      "optionen": []
+    },
+    {
+      "name": "Alter des Bades",
+      "art": "kurz",
+      "optionen": []
+    },
+    {
+      "name": "Parken",
+      "art": "auswahl",
+      "optionen": [
+        "Stellplatz",
+        "Einfahrt",
+        "Nur Straße"
+      ]
+    },
+    {
+      "name": "Budgetvorstellung",
+      "art": "text",
+      "optionen": []
+    },
+    {
+      "name": "Mitentscheider",
+      "art": "auswahl",
+      "optionen": [
+        "Entscheidet allein",
+        "Ehepartner",
+        "Vermieter",
+        "Eigentümer",
+        "Älteres Familienmitglied"
+      ]
+    },
+    {
+      "name": "Gewerke",
+      "art": "auswahl",
+      "optionen": [
+        "Alles aus einer Hand",
+        "mit Sanitär",
+        "mit Elektrik",
+        "inklusive Objekte (WC, Waschtisch etc.)"
+      ]
+    },
+    {
+      "name": "Fotos per",
+      "art": "auswahl",
+      "optionen": [
+        "WhatsApp",
+        "E-Mail"
+      ]
+    }
+  ],
+  "feldUmsetzung": "Gewünschte Umsetzung",
+  "feldFlaeche": "Badgröße in m²",
+  "feldNotizen": "Notizen",
+  "fassung": "2026-12-17 14:35"
+}
